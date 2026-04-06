@@ -58,7 +58,7 @@ eval "$(zoxide init --cmd cd zsh)"
 [ -s "$HOME/.bun/_bun" ] && source "$HOME/.bun/_bun"
 
 # Load custom scripts
-for file in ~/.zsh/*.zsh; do
+for file in ~/.zsh/**/*.zsh; do
   source "$file"
 done
 

@@ -6,6 +6,7 @@ alias l='ls -CF'
 alias e='explorer.exe'
 alias g='git'
 alias h='hx'
+alias hd='herdr'
 alias b='cd ..'
 alias lg='lazygit'
 # pokeget skitty -s --hide-name > ~/.config/fastfetch/ascii.txt

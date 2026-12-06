@@ -1,14 +1,16 @@
 theme = "transparent_background"
+# theme = "ember"
 
 [editor]
 line-number = "relative"
 bufferline = "multiple"
+cursorline = true
 true-color = true
 auto-format = false
 end-of-line-diagnostics = "hint" 
 
 [editor.inline-diagnostics]
-cursor-line = "error"
+cursor-line = "disable" # error
 other-lines = "disable"
 
 [editor.cursor-shape]
@@ -22,6 +24,9 @@ enable = true
 [editor.file-picker]
 hidden = false
 git-global = false
+
+[editor.gutters]
+layout = ["diagnostics", "line-numbers", "spacer", "diff", "spacer"]
 
 # [editor.whitespace.render]
 # space = "all"

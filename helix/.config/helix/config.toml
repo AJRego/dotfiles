@@ -41,14 +41,11 @@ character = "┊" # "▏", "┆", "┊", "⸽"
 skip-levels = 1
 
 [editor.statusline]
-separator = "│"
-mode.normal = "NORMAL"
-mode.insert = "INSERT"
-mode.select = "SELECT"
-left = ["mode", "spinner", "diagnostics"]
-# left = ["mode", "spinner", "version-control", "file-name"]
-center = ["file-name"]
-right = ["version-control", "selections", "position", "file-encoding", "file-line-ending", "file-type"]
+mode.normal = "[NORMAL]"
+mode.insert = "[INSERT]"
+mode.select = "[SELECT]"
+left = ["mode", "spinner", "diagnostics", "file-name", "file-modification-indicator"]
+right = ["version-control", "position", "file-encoding", "file-line-ending", "file-type"]
 
 [editor.lsp]
 auto-signature-help = false

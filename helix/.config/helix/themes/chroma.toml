@@ -1,0 +1,85 @@
+# Generado por Chroma. No editar a mano: se sobreescribe en cada `chroma apply`.
+# Uso: copia este archivo a ~/.config/helix/themes/chroma.toml y ejecuta `:theme chroma`.
+
+bg = "#002b36"
+fg = "#839496"
+cursor = "#93a1a1"
+selection = "#073642"
+accent = "#268bd2"
+
+black = "#073642"
+red = "#dc322f"
+green = "#859900"
+yellow = "#b58900"
+blue = "#268bd2"
+magenta = "#d33682"
+cyan = "#2aa198"
+white = "#eee8d5"
+
+bright_black = "#586e75"
+bright_red = "#dc322f"
+bright_green = "#859900"
+bright_yellow = "#b58900"
+bright_blue = "#268bd2"
+bright_magenta = "#d33682"
+bright_cyan = "#2aa198"
+bright_white = "#fdf6e3"
+
+"ui.background" = { bg = "bg" }
+"ui.text" = "fg"
+"ui.text.focus" = "fg"
+"ui.cursor" = { fg = "bg", bg = "cursor" }
+"ui.cursor.primary" = { fg = "bg", bg = "cursor" }
+"ui.cursor.match" = { fg = "yellow", modifiers = ["bold"] }
+"ui.selection" = { bg = "selection" }
+"ui.selection.primary" = { bg = "selection" }
+"ui.cursorline.primary" = { bg = "black" }
+"ui.linenr" = "bright_black"
+"ui.linenr.selected" = "accent"
+"ui.gutter" = { bg = "bg" }
+"ui.statusline" = { fg = "fg", bg = "black" }
+"ui.statusline.inactive" = { fg = "bright_black", bg = "bg" }
+"ui.statusline.normal" = { fg = "bg", bg = "accent", modifiers = ["bold"] }
+"ui.popup" = { bg = "black" }
+"ui.window" = "selection"
+"ui.help" = { fg = "fg", bg = "black" }
+"ui.menu" = { fg = "fg", bg = "black" }
+"ui.menu.selected" = { fg = "bg", bg = "accent" }
+"ui.virtual.whitespace" = "bright_black"
+"ui.virtual.indent-guide" = "bright_black"
+"ui.virtual.ruler" = { bg = "black" }
+
+"diagnostic.error" = { underline = { color = "red", style = "curl" } }
+"diagnostic.warning" = { underline = { color = "yellow", style = "curl" } }
+"diagnostic.info" = { underline = { color = "cyan", style = "curl" } }
+"diagnostic.hint" = { underline = { color = "bright_black", style = "curl" } }
+
+"comment" = "bright_black"
+"keyword" = "magenta"
+"keyword.control" = "magenta"
+"operator" = "cyan"
+"punctuation" = "fg"
+"punctuation.bracket" = "fg"
+"punctuation.delimiter" = "fg"
+"string" = "green"
+"constant" = "yellow"
+"constant.numeric" = "yellow"
+"constant.builtin" = "yellow"
+"function" = "blue"
+"function.macro" = "blue"
+"constructor" = "cyan"
+"type" = "cyan"
+"type.builtin" = "cyan"
+"variable" = "fg"
+"variable.parameter" = "red"
+"variable.builtin" = "red"
+"label" = "accent"
+"namespace" = "cyan"
+"attribute" = "yellow"
+"markup.heading" = { fg = "blue", modifiers = ["bold"] }
+"markup.bold" = { modifiers = ["bold"] }
+"markup.italic" = { modifiers = ["italic"] }
+"markup.link" = { fg = "accent", modifiers = ["underlined"] }
+"diff.plus" = "green"
+"diff.minus" = "red"
+"diff.delta" = "yellow"

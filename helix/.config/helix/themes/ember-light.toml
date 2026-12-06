@@ -1,0 +1,146 @@
+# Ember Light theme for Helix
+# Warm parchment for long sessions.
+
+"constant" = "ivory"
+"constant.builtin" = "steel"
+"constant.builtin.boolean" = "steel"
+"constant.builtin.character" = "mauve"
+"constant.character.escape" = "gold"
+"constant.macro" = "steel"
+"constant.numeric" = "mauve"
+"constructor" = "gold"
+
+"diagnostic" = { underline = { color = "gold", style = "curl" } }
+"diagnostic.error" = { underline = { color = "rose", style = "curl" } }
+"error" = "rose"
+"diagnostic.hint" = { underline = { color = "sage", style = "curl" } }
+"hint" = "sage"
+"diagnostic.info" = { underline = { color = "steel", style = "curl" } }
+"info" = "steel"
+"diagnostic.warning" = { underline = { color = "gold", style = "curl" } }
+"warning" = "gold"
+"diagnostic.unnecessary" = { modifiers = ["dim"] }
+"diagnostic.deprecated" = { modifiers = ["crossed_out"] }
+
+"diff.delta" = "gold"
+"diff.minus" = "rose"
+"diff.plus" = "olive"
+
+"function" = "gold"
+"function.builtin" = "sage"
+"function.method" = "gold"
+"function.macro" = "steel"
+"function.special" = "steel"
+
+"git.delta.moved" = "orange"
+
+"keyword" = "coral"
+"keyword.control.conditional" = "coral"
+"keyword.control.exception" = "coral"
+"keyword.control.repeat" = "coral"
+"keyword.directive" = "coral"
+"keyword.function" = "coral"
+"keyword.operator" = "coral"
+"keyword.return" = "coral"
+"keyword.storage.modifier" = "coral"
+"keyword.storage.type" = "coral"
+
+"punctuation" = "ivory_bright"
+"punctuation.bracket" = "ivory_bright"
+"punctuation.delimiter" = "ivory_bright"
+"punctuation.special" = "coral"
+
+"string" = "olive"
+"string.escape" = "gold"
+"string.regex" = "gold"
+"string.special" = "gold"
+
+"type" = "sage"
+"type.builtin" = "sage"
+
+"variable" = "ivory"
+"variable.builtin" = "steel"
+"variable.other.member" = "ivory"
+"variable.parameter" = "gold"
+"attribute" = "steel"
+
+"label" = "sage"
+"namespace" = "ivory"
+"operator" = "steel"
+"special" = "steel"
+"tag" = "sage"
+"comment" = { fg = "ash_bright", modifiers = ["italic"] }
+
+## EDITOR UI COLORS
+
+"ui.background" = { bg = "ash0" }
+"ui.text" = "ivory"
+"ui.window" = "ash1"
+
+"ui.debug.active" = "gold"
+"ui.debug.breakpoint" = "rose"
+
+"ui.menu" = { bg = "ash1" }
+"ui.menu.scroll" = { fg = "ivory", bg = "ash3" }
+"ui.menu.selected" = { fg = "gold", bg = "ash2" }
+"ui.popup" = { bg = "ash1" }
+"ui.popup.info" = { bg = "ash1" }
+"ui.help" = { bg = "ash1" }
+"ui.text.focus" = { fg = "gold", bg = "ash2" }
+
+"ui.gutter" = "ivory_dim"
+"ui.linenr" = "ash3"
+"ui.linenr.selected" = "ivory_dim"
+
+"ui.cursor" = { fg = "ivory", modifiers = ["reversed"] }
+"ui.cursorcolumn.primary" = { bg = "ash1" }
+"ui.cursorline.primary" = { bg = "ash1" }
+"ui.cursor.match" = { bg = "ash3" }
+
+"ui.selection" = { bg = "ash3" }
+"ui.highlight" = { fg = "gold", bg = "ash2" }
+
+"ui.statusline" = { bg = "ash1" }
+"ui.statusline.inactive" = { fg = "gold", bg = "ash1" }
+"ui.statusline.insert" = { fg = "ash1", bg = "ivory_bright" }
+"ui.statusline.normal" = { fg = "ash1", bg = "gold" }
+"ui.statusline.select" = { fg = "ash1", bg = "sage" }
+"ui.statusline.separator" = "ash3"
+
+"ui.virtual.indent-guide" = "ash3"
+"ui.virtual.inlay-hint" = { fg = "ash3", modifiers = ["italic"] }
+"ui.virtual.jump-label" = { fg = "rose", modifiers = ["bold"] }
+"ui.virtual.ruler" = { bg = "ash1" }
+"ui.virtual.whitespace" = "ash3"
+"ui.virtual.wrap" = "ash3"
+
+"ui.bufferline" = { fg = "ivory_dim", bg = "ash1" }
+"ui.bufferline.active" = { fg = "ivory_bright", bg = "ash2", underline = { color = "gold", style = "line" }, modifiers = [ "italic" ] }
+
+"markup.heading" = "gold"
+"markup.list" = "steel"
+"markup.bold" = { modifiers = ["bold"] }
+"markup.italic" = { modifiers = ["italic"] }
+"markup.strikethrough" = { modifiers = ["crossed_out"] }
+"markup.link.text" = "gold"
+"markup.raw" = "sage"
+
+rainbow = ["gold", "mauve", "olive", "orange"]
+
+[palette]
+ash0 = "#e6dac4"
+ash1 = "#d8ccb2"
+ash2 = "#cfc2a8"
+ash3 = "#c5b89e"
+ash_bright = "#706070"
+ivory = "#282418"
+ivory_dim = "#3a3423"
+ivory_bright = "#1c1b19"
+coral = "#b84c30"
+orange = "#946030"
+gold = "#7a6820"
+olive = "#4a6830"
+sage = "#386858"
+steel = "#3a6080"
+rose = "#905050"
+mauve = "#706070"

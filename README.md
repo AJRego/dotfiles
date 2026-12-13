@@ -1,8 +1,8 @@
 # Dotfiles
 
-A configured environment for **WSL2 (Ubuntu 22.04 LTS)** on **Windows 11**
+My personal setup for **CachyOS**, managed with **GNU Stow**.
 
-Focused on minimalism, performance, and a consistent **Nord** color palette
+Small and fast, with a consistent **Nord** palette.
 
 ## Preview
 
@@ -14,26 +14,33 @@ Focused on minimalism, performance, and a consistent **Nord** color palette
 
 ## Setup
 
-Configurations are managed via gnu stow + git
-
 ```sh
-# clone repository
-git clone https://github.com/ajrego/dotfiles.git ~/.dotfiles
+git clone git@github.com:AJRego/dotfiles.git ~/.dotfiles
 cd ~/.dotfiles
-
-# link configurations
-stow zsh
-stow git
-stow helix
-stow just
-stow fastfetch
-stow lazygit
+stow -v -t ~ git helix lazygit just zsh fastfetch p10k foot
 ```
 
-## Workflow
+Every top-level directory is a stow package: `fastfetch`, `foot`, `git`, `helix`,
+`just`, `lazygit`, `p10k`, `zsh`.
 
-Includes a `justfile` to automate common tasks and shortcuts for my daily workflow
+## zsh
+
+`~/.zshenv` only sets the XDG paths and `ZDOTDIR=~/.config/zsh`, so the rest of the
+config lives inside `$XDG_CONFIG_HOME`. `~/.config/zsh/.zshrc` loads the distro base
+first (`cachyos-zsh-config`: oh-my-zsh, plugins, powerlevel10k) and then the modules
+of `config/`:
+
+| Module | Responsibility |
+|---|---|
+| `env.zsh` | integrations run when the shell opens (fnm, fzf options) |
+| `history.zsh` | only the deltas on top of oh-my-zsh |
+| `keybinds.zsh` | custom keys |
+| `aliases.zsh` | custom aliases |
+| `functions.zsh` | custom functions |
+
+To add a module: create `config/<name>.zsh` and add it to the `zsh_modules` array.
 
 ## Status
 
-Active work in progress. Optimizing for a fullstack development workflow on WSL
+Work in progress: moving from WSL2 (Ubuntu 22.04) to CachyOS. The `just` package
+holds the recipes I use day to day.

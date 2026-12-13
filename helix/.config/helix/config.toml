@@ -1,5 +1,4 @@
 theme = "transparent_background"
-# theme = "ember"
 
 [editor]
 line-number = "relative"

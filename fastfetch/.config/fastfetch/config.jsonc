@@ -34,12 +34,6 @@
       "key": "Memory",
       "format": "{used} / {total}"
     },
-    // {
-    //   "type": "disk",
-    //   "key": "Disk",
-    //   "folders": "/mnt/c",
-    //   "format": "{size-used} / {size-total}"
-    // },
     {
       "type": "colors",
       "symbol": "circle",

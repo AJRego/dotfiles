@@ -1,32 +1,32 @@
 gui:
   theme:
     activeBorderColor:
-      - "#31748f"
+      - "#88c0d0" # nord8 frost
       - bold
     inactiveBorderColor:
-      - "#6e6a86"
+      - "#4c566a" # nord3
     searchingActiveBorderColor:
-      - "#ebbcba"
+      - "#ebcb8b" # nord13 yellow
       - bold
     optionsTextColor:
-      - "#9ccfd8"
+      - "#81a1c1" # nord9
     selectedLineBgColor:
-      - "#31748f"
+      - "#434c5e" # nord2, keeps nord4 text readable
     inactiveViewSelectedLineBgColor:
-      - "#26233a"
+      - "#3b4252" # nord1
       - bold
     cherryPickedCommitFgColor:
-      - "#1f1d2e"
+      - "#2e3440" # nord0
     cherryPickedCommitBgColor:
-      - "#ebbcba"
+      - "#b48ead" # nord15 purple
     markedBaseCommitFgColor:
-      - "#9ccfd8"
+      - "#2e3440" # nord0
     markedBaseCommitBgColor:
-      - "#f6c177"
+      - "#8fbcbb" # nord7
     unstagedChangesColor:
-      - "#eb6f92"
+      - "#bf616a" # nord11 red
     defaultFgColor:
-      - "#e0def4"
+      - "#e5e9f0" # nord5, same as FZF_DEFAULT_OPTS
   disableStartupPopups: true
   nerdFontsVersion: "3"
   showFileTree: true

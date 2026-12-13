@@ -1,22 +1,10 @@
+# own aliases
+
 alias tr='tree -I ".git|node_modules|dist" -a .'
-alias ls='ls --color'
-alias ll='ls -alF'
-alias la='ls -A'
-alias l='ls -CF'
-alias e='explorer.exe'
-alias g='git'
-alias h='hx'
-alias hd='herdr'
 alias b='cd ..'
-alias lg='lazygit'
-# pokeget skitty -s --hide-name > ~/.config/fastfetch/ascii.txt
-alias ff='fastfetch'
-alias s='spf'
+alias hx='helix'
 alias j='just'
-# alias t='tmux'
-alias z='zellij'
-alias update='sudo apt update && sudo apt upgrade -y && sudo apt autoremove -y'
+alias lg='lazygit'
+alias ff='fastfetch'
 alias reload='exec zsh'
 alias usage='du -h --max-depth=1 | sort -h'
-alias bat=batcat
-alias oc=opencode

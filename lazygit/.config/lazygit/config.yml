@@ -31,10 +31,10 @@ gui:
   nerdFontsVersion: "3"
   showFileTree: true
 git:
-  branchPrefix: "ISSUE_"
+  branchPrefix: "feature/"
   commitPrefix:
-    - pattern: "^\\w+_(\\d+).*"
-      replace: ' (assure-crm#$1)'
+    - pattern: "^[^/]+/(\\d+).*"
+      replace: ' (#$1)'
 os:
   edit: "helix {{filename}}"
   editAtLine: "helix +{{line}} {{filename}}"

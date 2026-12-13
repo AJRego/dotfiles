@@ -46,5 +46,3 @@
 	insteadOf = "gh:"
 [url "git@gitlab.com:"]
 	insteadOf = "gl:"
-[url "git@git.assureforlife.com:assure-apps/"]
-	insteadOf = "assure:"

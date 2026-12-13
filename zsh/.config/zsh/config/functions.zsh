@@ -1,3 +1,7 @@
+# own functions
+
+# ── yts: search YouTube with fzf and play with mpv ────────────────────────────
+# Requires: yt-dlp, chafa, fzf, mpv, curl
 yts() {
   _yts_api() {
     setopt local_options noglob
@@ -20,5 +24,5 @@ yts() {
     --bind "change:reload:sleep 0.3; $api {q}" \
     --delimiter '\t' --with-nth 2 \
     --preview "$api {1} {2} {3} {4}" \
-    --bind 'enter:execute-silent(mpv.exe {5})'
+    --bind 'enter:execute-silent(mpv {5})'
 }

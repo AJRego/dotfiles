@@ -47,23 +47,26 @@ deploy: b
 [no-cd]
 web:
   #!/usr/bin/env bash
-  set -e
-  url="https://$(git remote get-url origin | sed 's/.*@//;s/:/\//;s/.git$//')"
-  echo "🔗 $url"
-  explorer.exe "$url" || true
+  set -euo pipefail
+  remote="$(git remote get-url origin)"
+  case "$remote" in
+    git@*:*)
+      path="${remote#git@}"
+      url="https://${path/:/\/}"
+      ;;
+    ssh://git@*/*)
+      url="https://${remote#ssh://git@}"
+      ;;
+    *)
+      url="$remote"
+      ;;
+  esac
+  url="${url%.git}"
+  echo ">> $url"
+  xdg-open "$url" >/dev/null 2>&1 &
 
 # ========= editors =========
-# open with zed
+# open with helix
 [no-cd]
-zed:
-  zed .
-
-# open with antigravity
-[no-cd]
-a:
-  antigravity .
-
-# open with cursor
-[no-cd]
-c:
-  cursor .
+helix:
+  helix .

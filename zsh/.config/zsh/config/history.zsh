@@ -1,0 +1,9 @@
+# only the deltas on top of oh-my-zsh
+
+HISTSIZE=100000
+SAVEHIST=$HISTSIZE
+
+setopt HIST_IGNORE_ALL_DUPS
+setopt HIST_SAVE_NO_DUPS
+setopt HIST_FIND_NO_DUPS
+setopt HIST_REDUCE_BLANKS

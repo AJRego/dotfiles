@@ -36,8 +36,4 @@ git:
     - pattern: "^[^/]+/(\\d+).*"
       replace: ' (#$1)'
 os:
-  edit: "helix {{filename}}"
-  editAtLine: "helix +{{line}} {{filename}}"
-  editAtLineAndWait: "helix --blocking +{{line}} {{filename}}"
-  editInTerminal: true
-  openDirInEditor: 'helix {{dir}}'
+  editPreset: helix

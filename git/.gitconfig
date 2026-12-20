@@ -45,3 +45,7 @@
 	insteadOf = "gh:"
 [url "git@gitlab.com:"]
 	insteadOf = "gl:"
+
+[ghq]
+	root = ~/Projects/ghq
+	user = AJRego
